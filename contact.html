@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with VÉRDELLE.">
+    <title>Contact Us | VÉRDELLE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="contact">
+
+<header class="site-header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">VÉRDELLE<span>.</span></a>
+
+        <div class="nav-right">
+            <button class="theme-toggle" aria-label="Switch to light mode" title="Change theme">
+                <span class="theme-icon">☼</span>
+            </button>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li><a href="contact.html" class="nav-cta">Let's Talk <span>↗</span></a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero container contact-hero">
+        <p class="eyebrow"><span></span> LET'S CONNECT</p>
+
+        <h1>
+            Have something<br>
+            <span class="gradient-text">in mind?</span>
+        </h1>
+
+        <p>
+            Every great conversation starts somewhere.
+            We'd love to hear from you.
+        </p>
+
+        <div class="page-hero-mark">✳</div>
+    </section>
+
+    <!-- CONTACT CONTENT -->
+    <section class="contact-section section-padding">
+        <div class="container contact-grid">
+
+            <div class="contact-info">
+                <p class="eyebrow"><span></span> GET IN TOUCH</p>
+
+                <h2>
+                    Let's make<br>
+                    <span class="accent-text">something happen.</span>
+                </h2>
+
+                <p class="contact-description">
+                    Have a question, an idea or simply want to say hello?
+                    Send us a message using the form.
+                    We'd love to hear from you.
+                </p>
+
+                <div class="contact-detail">
+                    <span class="detail-icon">✉</span>
+                    <div>
+                        <small>EMAIL</small>
+                        <a href="mailto:hello@verdelle.example">
+                            hello@verdelle.example
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span class="detail-icon">↗</span>
+                    <div>
+                        <small>OUR APPROACH</small>
+                        <p>Thoughtful conversations. Meaningful ideas.</p>
+                    </div>
+                </div>
+
+                <div class="contact-decoration">VÉRDELLE</div>
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-wrapper">
+
+                <form class="contact-form" id="contactForm" novalidate>
+
+                    <div class="form-heading">
+                        <p class="eyebrow"><span></span> SEND A MESSAGE</p>
+                        <h3>Let's start a conversation.</h3>
+                        <p>Fill in the details below and we'll be in touch.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            aria-describedby="nameError"
+                        >
+                        <small class="error-message" id="nameError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            aria-describedby="emailError"
+                        >
+                        <small class="error-message" id="emailError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Tell us what's on your mind..."
+                            aria-describedby="messageError"
+                        ></textarea>
+                        <small class="error-message" id="messageError"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        Send Message <span>↗</span>
+                    </button>
+
+                    <p class="form-success" id="formSuccess" role="status" aria-live="polite">
+                        <span>✓</span> Your message has been validated successfully!
+                    </p>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+
+        <div class="footer-top">
+            <div>
+                <a href="index.html" class="logo">VÉRDELLE<span>.</span></a>
+                <p>Beyond ordinary. Into extraordinary.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 VÉRDELLE. All rights reserved.</p>
+            <p>Designed with intention. ✦</p>
+        </div>
+
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
