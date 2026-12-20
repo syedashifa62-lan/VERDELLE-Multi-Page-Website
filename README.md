@@ -93,7 +93,7 @@ VERDELLE-Multi-Page-Website/
 
 ## 👩‍💻 Author
 
-**Syeda Shifa**
+**Syeda Shifa Mahjabeen**
 
 Frontend Development Enthusiast
 
